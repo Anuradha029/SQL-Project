@@ -1,0 +1,7 @@
+department_id,department_name,head_employee_id,location,annual_budget,employee_count
+1,Engineering,1,Bangalore,95000000,30
+2,Sales,2,Mumbai,60000000,22
+3,HR,3,Delhi,18000000,10
+4,Finance,4,Mumbai,25000000,14
+5,Marketing,5,Bangalore,30000000,12
+6,Operations,6,Delhi,28000000,12

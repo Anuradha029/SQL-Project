@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,email,gender,department,job_title,salary,bonus,hire_date,manager_id,city,performance_rating,is_active
+1,Aarav,Sharma,aarav.sharma@company.com,M,Engineering,CTO,4500000,500000,2015-03-12,,Bangalore,5,1
+2,Priya,Mehta,priya.mehta@company.com,F,Sales,VP Sales,3800000,450000,2016-01-18,1,Mumbai,4,1
+3,Neha,Kapoor,neha.kapoor@company.com,F,HR,HR Director,3200000,300000,2016-06-05,1,Delhi,4,1
+4,Rohan,Iyer,rohan.iyer@company.com,M,Finance,CFO,4200000,480000,2015-09-21,1,Mumbai,5,1
+5,Kavya,Nair,kavya.nair@company.com,F,Marketing,CMO,3600000,400000,2017-02-14,1,Bangalore,4,1
+6,Vikram,Singh,vikram.singh@company.com,M,Operations,COO,4000000,420000,2015-11-30,1,Delhi,5,1
+7,Ananya,Reddy,ananya.reddy@company.com,F,Engineering,Engineering Manager,2400000,250000,2017-04-10,1,Hyderabad,5,1
+8,Arjun,Patel,arjun.patel@company.com,M,Sales,Sales Manager,1900000,220000,2018-01-22,2,Mumbai,4,1
+9,Sneha,Joshi,sneha.joshi@company.com,F,HR,HR Manager,1700000,150000,2018-05-17,3,Pune,4,1
+10,Karan,Malhotra,karan.malhotra@company.com,M,Finance,Finance Manager,2100000,200000,2017-08-29,4,Delhi,4,1
+11,Isha,Banerjee,isha.banerjee@company.com,F,Marketing,Marketing Manager,1950000,180000,2018-03-12,5,Kolkata,4,1
+12,Rahul,Verma,rahul.verma@company.com,M,Operations,Operations Manager,1850000,170000,2018-07-09,6,Pune,3,1
+13,Aditya,Kulkarni,aditya.kulkarni@company.com,M,Engineering,Senior Software Engineer,1650000,120000,2019-02-11,7,Pune,5,1
+14,Meera,Krishnan,meera.krishnan@company.com,F,Engineering,Software Engineer,1100000,80000,2020-06-15,7,Chennai,4,1
+15,Siddharth,Rao,siddharth.rao@company.com,M,Engineering,DevOps Engineer,1350000,90000,2019-09-02,7,Bangalore,4,1
+16,Divya,Menon,divya.menon@company.com,F,Engineering,Data Engineer,1500000,110000,2019-11-25,7,Bangalore,5,1
+17,Harsh,Agarwal,harsh.agarwal@company.com,M,Engineering,QA Engineer,850000,50000,2021-01-18,7,Delhi,3,1
+18,Pooja,Desai,pooja.desai@company.com,F,Engineering,Software Engineer,1050000,70000,2021-03-08,7,Mumbai,4,1
+19,Nikhil,Chopra,nikhil.chopra@company.com,M,Engineering,Senior Software Engineer,1700000,130000,2018-10-22,7,Hyderabad,5,1
+20,Shruti,Bhatt,shruti.bhatt@company.com,F,Engineering,QA Engineer,800000,,2021-07-12,7,Pune,3,1
+21,Manish,Gupta,manish.gupta@company.com,M,Engineering,Software Engineer,1150000,85000,2020-02-24,7,Delhi,4,1
+22,Ritu,Saxena,ritu.saxena@company.com,F,Engineering,Data Engineer,1450000,100000,2020-08-31,7,Hyderabad,4,1
+23,Tarun,Bose,tarun.bose@company.com,M,Engineering,DevOps Engineer,1400000,95000,2019-05-20,7,Kolkata,4,1
+24,Lakshmi,Pillai,lakshmi.pillai@company.com,F,Engineering,Software Engineer,1000000,,2022-01-10,7,Chennai,3,1
+25,Gaurav,Mishra,gaurav.mishra@company.com,M,Engineering,Software Engineer,950000,60000,2022-04-18,7,Bangalore,3,1
+26,Aditi,Sinha,aditi.sinha@company.com,F,Engineering,Senior Software Engineer,1600000,115000,2019-03-14,7,Kolkata,5,1
+27,Pranav,Jain,pranav.jain@company.com,M,Engineering,QA Engineer,780000,,2022-09-05,7,Mumbai,2,1
+28,Swati,Chaudhary,swati.chaudhary@company.com,F,Engineering,Software Engineer,1080000,75000,2021-10-11,7,Delhi,4,1
+29,Yash,Thakur,yash.thakur@company.com,M,Engineering,Data Engineer,1380000,90000,2021-05-03,7,Pune,4,1
+30,Anjali,Deshmukh,anjali.deshmukh@company.com,F,Engineering,Software Engineer,920000,55000,2023-02-20,7,Mumbai,3,1
+31,Varun,Nambiar,varun.nambiar@company.com,M,Engineering,DevOps Engineer,1300000,85000,2020-11-16,7,Bangalore,4,1
+32,Tanvi,Shah,tanvi.shah@company.com,F,Engineering,QA Engineer,760000,,2023-06-12,7,Pune,3,1
+33,Deepak,Yadav,deepak.yadav@company.com,M,Engineering,Software Engineer,900000,50000,2023-03-27,7,Delhi,2,0
+34,Rhea,Fernandes,rhea.fernandes@company.com,F,Engineering,Software Engineer,1020000,65000,2022-07-25,7,Mumbai,4,1
+35,Kunal,Pandey,kunal.pandey@company.com,M,Engineering,Software Engineer,880000,,2024-01-15,7,Hyderabad,3,1
+36,Ishita,Roy,ishita.roy@company.com,F,Engineering,Data Engineer,1250000,80000,2022-12-05,7,Kolkata,4,1
+37,Mohit,Bansal,mohit.bansal@company.com,M,Engineering,Software Engineer,850000,,2024-05-20,7,Delhi,3,1
+38,Naina,Kohli,naina.kohli@company.com,F,Engineering,Software Engineer,820000,,2024-09-09,7,Chennai,3,1
+39,Abhishek,Tiwari,abhishek.tiwari@company.com,M,Engineering,QA Engineer,720000,,2025-02-03,7,Bangalore,,1
+40,Simran,Kaur,simran.kaur@company.com,F,Engineering,Software Engineer,800000,,2025-06-16,7,Pune,,1
+41,Rajesh,Khanna,rajesh.khanna@company.com,M,Sales,Account Manager,1250000,180000,2018-09-10,8,Mumbai,5,1
+42,Aisha,Khan,aisha.khan@company.com,F,Sales,Sales Executive,700000,90000,2020-03-02,8,Delhi,4,1
+43,Sandeep,Rawat,sandeep.rawat@company.com,M,Sales,Sales Executive,680000,75000,2020-07-13,8,Delhi,3,1
+44,Preeti,Goswami,preeti.goswami@company.com,F,Sales,Account Manager,1180000,160000,2019-04-08,8,Kolkata,4,1
+45,Amit,Dubey,amit.dubey@company.com,M,Sales,Sales Analyst,900000,40000,2021-02-22,8,Pune,4,1
+46,Komal,Arora,komal.arora@company.com,F,Sales,Sales Executive,650000,60000,2021-08-16,8,Mumbai,3,1
+47,Vivek,Menon,vivek.menon@company.com,M,Sales,Account Manager,1220000,170000,2019-12-09,8,Chennai,5,1
+48,Radhika,Iyer,radhika.iyer@company.com,F,Sales,Sales Executive,640000,55000,2022-03-14,8,Chennai,3,1
+49,Sahil,Mehra,sahil.mehra@company.com,M,Sales,Sales Executive,620000,,2022-06-27,8,Delhi,2,1
+50,Nisha,Pillai,nisha.pillai@company.com,F,Sales,Sales Analyst,880000,35000,2021-11-01,8,Bangalore,4,1
+51,Dhruv,Anand,dhruv.anand@company.com,M,Sales,Sales Executive,600000,45000,2023-01-23,8,Mumbai,3,1
+52,Mansi,Trivedi,mansi.trivedi@company.com,F,Sales,Account Manager,1150000,150000,2020-10-19,8,Pune,4,1
+53,Ayush,Garg,ayush.garg@company.com,M,Sales,Sales Executive,590000,,2023-05-08,8,Delhi,2,0
+54,Bhavna,Solanki,bhavna.solanki@company.com,F,Sales,Sales Executive,610000,50000,2023-08-21,8,Hyderabad,3,1
+55,Rohit,Saini,rohit.saini@company.com,M,Sales,Sales Analyst,850000,30000,2022-10-10,8,Bangalore,3,1
+56,Tara,Bhatia,tara.bhatia@company.com,F,Sales,Sales Executive,580000,,2024-02-12,8,Mumbai,3,1
+57,Jatin,Oberoi,jatin.oberoi@company.com,M,Sales,Sales Executive,570000,,2024-06-24,8,Delhi,3,1
+58,Zoya,Siddiqui,zoya.siddiqui@company.com,F,Sales,Account Manager,1100000,140000,2021-04-26,8,Hyderabad,4,1
+59,Pankaj,Dutta,pankaj.dutta@company.com,M,Sales,Sales Executive,560000,,2025-03-10,8,Kolkata,,1
+60,Esha,Rastogi,esha.rastogi@company.com,F,Sales,Sales Executive,550000,,2025-08-04,8,Pune,,1
+61,Rekha,Subramanian,rekha.subramanian@company.com,F,HR,Recruiter,720000,40000,2019-08-12,9,Chennai,4,1
+62,Sanjay,Kumar,sanjay.kumar@company.com,M,HR,HR Executive,650000,35000,2020-01-20,9,Delhi,3,1
+63,Madhuri,Phadke,madhuri.phadke@company.com,F,HR,HR Analyst,780000,30000,2021-06-07,9,Pune,4,1
+64,Ankit,Shukla,ankit.shukla@company.com,M,HR,Recruiter,700000,38000,2021-09-13,9,Mumbai,3,1
+65,Bhumika,Rathod,bhumika.rathod@company.com,F,HR,HR Executive,620000,,2022-11-14,9,Mumbai,3,1
+66,Kabir,Ahuja,kabir.ahuja@company.com,M,HR,HR Analyst,760000,28000,2022-05-30,9,Delhi,4,1
+67,Sonal,Mathur,sonal.mathur@company.com,F,HR,Recruiter,680000,,2023-09-18,9,Kolkata,3,0
+68,Irfan,Qureshi,irfan.qureshi@company.com,M,HR,HR Executive,600000,,2024-07-08,9,Hyderabad,3,1
+69,Harini,Venkatesh,harini.venkatesh@company.com,F,Finance,Financial Analyst,1050000,70000,2019-01-28,10,Chennai,5,1
+70,Mayank,Seth,mayank.seth@company.com,M,Finance,Accountant,780000,40000,2019-10-14,10,Delhi,4,1
+71,Chitra,Rangan,chitra.rangan@company.com,F,Finance,Auditor,1150000,75000,2018-12-03,10,Bangalore,4,1
+72,Parth,Vora,parth.vora@company.com,M,Finance,Financial Analyst,1000000,65000,2020-05-11,10,Mumbai,4,1
+73,Shweta,Pandit,shweta.pandit@company.com,F,Finance,Accountant,740000,35000,2020-09-28,10,Pune,3,1
+74,Akash,Bhargava,akash.bhargava@company.com,M,Finance,Auditor,1120000,70000,2021-03-15,10,Delhi,4,1
+75,Vandana,Reddy,vandana.reddy@company.com,F,Finance,Financial Analyst,980000,60000,2021-12-06,10,Hyderabad,4,1
+76,Suresh,Naik,suresh.naik@company.com,M,Finance,Accountant,720000,,2022-02-21,10,Mumbai,3,1
+77,Payal,Jindal,payal.jindal@company.com,F,Finance,Accountant,700000,,2023-04-17,10,Delhi,2,1
+78,Lokesh,Babu,lokesh.babu@company.com,M,Finance,Financial Analyst,950000,55000,2022-08-08,10,Chennai,4,1
+79,Archana,Sen,archana.sen@company.com,F,Finance,Auditor,1080000,65000,2023-07-31,10,Kolkata,3,1
+80,Dev,Malhotra,dev.malhotra@company.com,M,Finance,Accountant,680000,,2024-10-14,10,Delhi,3,1
+81,Mitali,Ghosh,mitali.ghosh@company.com,F,Marketing,Content Strategist,850000,50000,2019-06-17,11,Kolkata,4,1
+82,Rishi,Kapoor,rishi.kapoor@company.com,M,Marketing,SEO Specialist,800000,45000,2020-04-06,11,Bangalore,4,1
+83,Jyoti,Hegde,jyoti.hegde@company.com,F,Marketing,Brand Manager,1300000,90000,2019-02-25,11,Bangalore,5,1
+84,Arnav,Bajaj,arnav.bajaj@company.com,M,Marketing,Content Strategist,820000,40000,2021-05-24,11,Mumbai,3,1
+85,Sakshi,Wagh,sakshi.wagh@company.com,F,Marketing,SEO Specialist,770000,,2022-01-31,11,Pune,3,1
+86,Lavanya,Shetty,lavanya.shetty@company.com,F,Marketing,Brand Manager,1250000,85000,2020-12-14,11,Bangalore,4,1
+87,Tushar,Kadam,tushar.kadam@company.com,M,Marketing,Content Strategist,780000,,2023-03-06,11,Pune,3,1
+88,Diya,Chatterjee,diya.chatterjee@company.com,F,Marketing,SEO Specialist,740000,,2023-10-23,11,Kolkata,2,0
+89,Neel,Parekh,neel.parekh@company.com,M,Marketing,Brand Manager,1200000,80000,2022-09-19,11,Mumbai,4,1
+90,Aarohi,Gill,aarohi.gill@company.com,F,Marketing,Content Strategist,720000,,2025-01-13,11,Delhi,,1
+91,Ramesh,Pillai,ramesh.pillai@company.com,M,Operations,Supply Chain Analyst,950000,55000,2018-11-19,12,Chennai,4,1
+92,Sunita,Rane,sunita.rane@company.com,F,Operations,Logistics Coordinator,680000,30000,2019-07-22,12,Mumbai,3,1
+93,Ajay,Choudhury,ajay.choudhury@company.com,M,Operations,Operations Analyst,880000,45000,2020-02-10,12,Kolkata,4,1
+94,Pallavi,Hiremath,pallavi.hiremath@company.com,F,Operations,Supply Chain Analyst,920000,50000,2020-10-05,12,Bangalore,4,1
+95,Naveen,Gowda,naveen.gowda@company.com,M,Operations,Logistics Coordinator,660000,,2021-07-26,12,Bangalore,3,1
+96,Rashmi,Bhide,rashmi.bhide@company.com,F,Operations,Operations Analyst,860000,40000,2021-10-18,12,Pune,3,1
+97,Sumit,Awasthi,sumit.awasthi@company.com,M,Operations,Logistics Coordinator,640000,,2022-12-12,12,Delhi,2,0
+98,Garima,Soni,garima.soni@company.com,F,Operations,Operations Analyst,840000,,2023-11-06,12,Delhi,3,1
+99,Faisal,Ansari,faisal.ansari@company.com,M,Operations,Supply Chain Analyst,900000,,2024-04-22,12,Hyderabad,3,1
+100,Trisha,Dsouza,trisha.dsouza@company.com,F,Operations,Logistics Coordinator,620000,,2025-10-06,12,Mumbai,,1
